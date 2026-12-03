@@ -20,13 +20,13 @@ De manière exceptionnelle vous pouvez demander à un autre Amapien de récupér
 
 Heureusement non ! Nous avons aujourd’hui 5 contrats différents (légumes, pain, miel, fromage, volaille) pour 5 paysans.
 # Pour les légumes, j’ai peur d’avoir que des topinambours !
-Depuis 10 ans, notre maraîcher Michel nous propose un panier composé d’au moins 7 variétés différentes. La saisonnalité fait qu’en hiver il y effectivement des légumes racines en quantité. Nous publions la liste des paniers désormais.
+Nos maraichers nous proposent un panier composé d’au moins 7 variétés différentes. La saisonnalité fait qu’en hiver il y effectivement des légumes racines en quantité. Nous publions la liste des paniers désormais.
 
 Il arrive que des Amapiens s’échangent des légumes entre eux.
 
 # Mais puis-je au moins savoir à l’avance ce qu’il y aura afin d’anticiper ?
 
-Notre maraicher est capable de nous dire ce qu’il y aura en gros 15 jours à l’avance. Reste à trouver la modalité afin de nous transmettre l’information. Il est toujours possible de lui demander chaque mardi ! C’est l’avantage de rencontrer son maraicher d’une semaine à l’autre !
+Nos maraichers sont capables de nous dire ce qu’il y aura en gros 15 jours à l’avance. Reste à trouver la modalité afin de nous transmettre l’information. Il est toujours possible de lui demander chaque mardi ! C’est l’avantage de rencontrer son maraicher d’une semaine à l’autre !
 
 # Est-ce qu’au moins je m’y retrouve financièrement ?
 
@@ -37,5 +37,11 @@ En magasin spécialisé, le modèle AMAP semble légèrement moins cher.
 Et l’équivalent en marché local, pas bio, donnerait un léger avantage… mais ce n’est pas en bio !
 
 En résumé, cela se joue à +/- 10%
+
+# Autre chose ?
+
+En adhérant à Champs du plaisir, vous devenez automatiquement intermittent·e. Vous pouvez alors choisir de rester " intermittent·e" et acheter un panier occasionnel, notamment pendant les vacances, selon les disponibilités laissées par les personnes ayant souscrit un contrat annuel.
+
+Pour souscrire au contrat d'engagement solidaire maraîcher annuel, adressez-nous votre demande à contact@champsduplaisir.fr. Faites le choix de bénéficier des légumes variés de saison, issus d’une agriculture solidaire de proximité et biologique, pour toute une année.
 
 [Voir nos paniers en vrai](/paniers-en-vrai)
