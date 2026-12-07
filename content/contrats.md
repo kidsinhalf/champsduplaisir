@@ -5,7 +5,7 @@ title = "Les Contrats"
 # Contrats en cours
 
 ## 🍆 Contrat Légumes (Ferme de l'Aunette)
-  * [Contrat 48 paniers](/contrats/Legumes-2026.pdf)
+  * [Contrat 48 paniers](/contrats/Contrat_Panier_legumes_2027_SPDP.pdf)
 ## 🥚 Contrat Oeufs (Ferme de l'Aunette)
   * [Contrat 2026](/contrats/Oeufs-2026.pdf)  
 
